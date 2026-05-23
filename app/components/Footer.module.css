@@ -1,0 +1,141 @@
+.footer {
+  background: var(--charcoal);
+  padding: 0 80px;
+  border-top: 1px solid rgba(153, 214, 200, 0.12);
+}
+
+.inner {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 48px;
+  padding: 60px 0 40px;
+}
+
+.logoWrap {
+  flex-shrink: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  margin-bottom: 10px;
+}
+
+.logoIce {
+  font-family: 'Caveat', cursive;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 32px;
+  color: var(--turquoise);
+  letter-spacing: -0.5px;
+}
+
+.logoPro {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
+  font-size: 32px;
+  color: var(--white);
+  letter-spacing: -1px;
+}
+
+.tagline {
+  font-family: 'Caveat', cursive;
+  font-style: italic;
+  font-size: 18px;
+  color: var(--turquoise);
+  opacity: 0.8;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nav a {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  color: var(--white);
+  opacity: 0.65;
+  transition: opacity 0.2s ease, color 0.2s ease;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  opacity: 1;
+  color: var(--turquoise);
+}
+
+.social {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.socialIcon {
+  color: var(--white);
+  opacity: 0.55;
+  transition: opacity 0.2s ease, color 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+.socialIcon:hover {
+  opacity: 1;
+  color: var(--turquoise);
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.legal {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: var(--white);
+  opacity: 0.35;
+}
+
+.made {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: var(--turquoise);
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 0 28px;
+  }
+
+  .top {
+    flex-direction: column;
+    gap: 36px;
+    padding-top: 48px;
+  }
+
+  .nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
+
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

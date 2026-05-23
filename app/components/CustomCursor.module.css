@@ -1,0 +1,21 @@
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--turquoise);
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: multiply;
+  transition: width 0.2s ease, height 0.2s ease, transform 0.06s linear;
+  will-change: transform;
+}
+
+.large {
+  width: 48px;
+  height: 48px;
+  margin-left: -12px;
+  margin-top: -12px;
+}

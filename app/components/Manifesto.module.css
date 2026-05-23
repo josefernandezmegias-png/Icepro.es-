@@ -1,0 +1,70 @@
+.section {
+  background: var(--turquoise);
+  padding: 120px 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.bigQuote {
+  position: absolute;
+  top: -60px;
+  left: -20px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
+  font-size: 320px;
+  color: var(--white);
+  opacity: 0.06;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+.quote {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
+  font-size: clamp(28px, 4.2vw, 58px);
+  color: var(--charcoal);
+  letter-spacing: -1.5px;
+  line-height: 1.15;
+  border: none;
+  padding: 0;
+  margin: 0 0 48px;
+}
+
+.link {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--charcoal);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: opacity 0.2s ease;
+  display: inline-block;
+}
+
+.link:hover {
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 80px 28px;
+  }
+
+  .bigQuote {
+    font-size: 200px;
+    top: -40px;
+  }
+
+  .quote {
+    letter-spacing: -0.5px;
+  }
+}

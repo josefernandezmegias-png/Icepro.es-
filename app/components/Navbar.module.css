@@ -1,0 +1,122 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 0 48px;
+  transition: background 0.3s ease, backdrop-filter 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav.scrolled {
+  background: rgba(47, 47, 47, 0.88);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(153, 214, 200, 0.12);
+}
+
+.inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+.logo {
+  background: none;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  line-height: 1;
+}
+
+.logoIce {
+  font-family: 'Caveat', cursive;
+  font-size: 28px;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--turquoise);
+  letter-spacing: -0.5px;
+}
+
+.logoPro {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
+  font-size: 28px;
+  color: var(--white);
+  letter-spacing: -1px;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  gap: 36px;
+}
+
+.links button {
+  background: none;
+  border: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--white);
+  opacity: 0.8;
+  transition: opacity 0.2s ease, color 0.2s ease;
+  padding: 4px 0;
+  position: relative;
+}
+
+.links button::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--turquoise);
+  transition: width 0.25s ease;
+}
+
+.links button:hover {
+  opacity: 1;
+  color: var(--turquoise);
+}
+
+.links button:hover::after {
+  width: 100%;
+}
+
+.cta {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  background: var(--turquoise);
+  color: var(--charcoal);
+  border: none;
+  border-radius: 100px;
+  padding: 12px 28px;
+  transition: transform 0.2s ease, background 0.2s ease;
+  white-space: nowrap;
+}
+
+.cta:hover {
+  transform: scale(1.05);
+  background: #aee4d8;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    padding: 0 20px;
+  }
+
+  .links {
+    display: none;
+  }
+
+  .inner {
+    height: 60px;
+  }
+}
